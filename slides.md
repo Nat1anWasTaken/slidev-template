@@ -44,32 +44,6 @@ kicker: Part 1
 > 結論或補充說明放在引用區塊，會變成細線下的灰字
 
 ---
-layout: three-cards
-cardColors: [blue, red, green]
-cardNumbers: ['01', '02', '03']
----
-
-# 三個重點
-
-::card1::
-
-### 第一點
-
-一兩句說明
-
-::card2::
-
-### 第二點
-
-一兩句說明
-
-::card3::
-
-### 第三點
-
-一兩句說明
-
----
 layout: two-cols-callout
 calloutKicker: Takeaway
 ---

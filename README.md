@@ -50,7 +50,6 @@ Every slide uses Google's four colours (`--google-blue`, `--google-red`, `--goog
 | `cover` | Title slide | `kicker`, `team`, `members`, `meta`, `topics`, `background`, `qr`, `qrLabel` |
 | `section` | Blue section divider | `kicker` |
 | `default` | Title plus content | |
-| `three-cards` | Three numbered cards | `cardColors`, `cardNumbers`, `::card1::` to `::card3::` |
 | `two-cols-callout` | Content on the left, a takeaway on the right | `calloutKicker`, `::left::`, `::right::` |
 | `figure` | Chart or image with a source line | `kicker`, `::figure::`, `::source::` |
 | `figure-side` | Text on the left, figure on the right | `kicker`, `figureWidth`, `::figure::`, `::source::` |
