@@ -1,3 +1,5 @@
+import '@fontsource-variable/noto-sans-tc'
+import '@fontsource-variable/noto-serif-tc'
 import '@slidev/client/styles/layouts-base.css'
 import './cjk.css'
 import './theme.css'

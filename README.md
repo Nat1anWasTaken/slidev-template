@@ -23,15 +23,13 @@ Then:
 pnpm dev           # preview slides.md
 pnpm build         # build to dist/
 pnpm export        # export a PDF (needs playwright-chromium)
-pnpm fonts         # rebuild the CJK font subsets (needs uv)
-pnpm fonts:check   # list characters missing from the subsets
 ```
 
 ## CI
 
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push to `main` and on every pull request:
 
-- **build:** checks the font subsets cover the slides, then builds the site with `--base /<repo>/`.
+- **build:** builds the site with `--base /<repo>/`.
 - **export:** exports the PDF and uploads it as the `slides-pdf` artifact.
 - **deploy:** on `main` only, publishes the build to GitHub Pages.
 
@@ -62,7 +60,7 @@ Components: `<QrCode url label caption size />`. Put several in a `<div class="g
 
 ### Chinese text
 
-Google Sans has no CJK glyphs, so the theme self-hosts subsets of Noto Sans TC and Noto Serif TC that contain only the characters the deck uses. After changing on-slide text, run `pnpm fonts` and commit the updated `theme/assets/fonts/`. If you forget, CI fails at `fonts:check` and lists the missing characters. Missing characters fall back to PingFang TC or Microsoft JhengHei, never to blank boxes.
+Google Sans has no CJK glyphs, so Chinese text uses Noto Sans TC and Noto Serif TC from [Fontsource](https://fontsource.org), installed as npm packages. The fonts are split into slices and the browser only downloads the ones a page needs, so there is nothing to rebuild after changing on-slide text. All slices are copied into `dist/` (about 17 MB in total). Characters the fonts do not cover fall back to PingFang TC or Microsoft JhengHei.
 
 ## License
 
