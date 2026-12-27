@@ -166,6 +166,12 @@ importers:
 
   .:
     dependencies:
+      '@fontsource-variable/noto-sans-tc':
+        specifier: ^6.0.0
+        version: 6.0.0
+      '@fontsource-variable/noto-serif-tc':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@slidev/cli':
         specifier: ^53.1.0
         version: 53.1.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.156.0)(@types/markdown-it@14.2.0)(@types/node@22.20.5)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.7(@types/node@22.20.5)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.45)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.0)(postcss@8.5.32)(rolldown@1.2.18)(srvx@1.0.8)
@@ -389,6 +395,12 @@ packages:
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
+
+  '@fontsource-variable/noto-sans-tc@6.0.0':
+    resolution: {integrity: sha512-Y0QVinX6hqwY0rfvG7i1P7STAGylEu654PUwlkNHoCTuUJNVGuIivsUHoeQxiw+/TD1FuJt4CN9QBPO1QctcRQ==}
+
+  '@fontsource-variable/noto-serif-tc@6.0.0':
+    resolution: {integrity: sha512-xxlLqVpqbuQUI+N7svXXB7yUgveDae9Qx5W4g6t+llnUURwl3AeKaIKfSh+0B3TDrn6Uc3J0AY8VdIYAeNNh2Q==}
 
   '@hono/node-server@2.1.6':
     resolution: {integrity: sha512-p/KH9MnfNcsm3sR6x4lNgm5j+QN4Et8srKredl9DZfXiyZ1UQ3aQ2YVpFLbqktYN5JI+DB+VZFKM2PqE5hLKjQ==}
@@ -3317,6 +3329,10 @@ snapshots:
       '@floating-ui/utils': 0.2.12
 
   '@floating-ui/utils@0.2.12': {}
+
+  '@fontsource-variable/noto-sans-tc@6.0.0': {}
+
+  '@fontsource-variable/noto-serif-tc@6.0.0': {}
 
   '@hono/node-server@2.1.6(hono@4.13.17)':
     dependencies:
