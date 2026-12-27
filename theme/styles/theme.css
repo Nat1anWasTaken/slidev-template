@@ -211,11 +211,6 @@ body,
   column-gap: 3.25rem;
 }
 
-.slidev-layout.three-cards {
-  display: flex;
-  flex-direction: column;
-}
-
 .slidev-layout.two-cols-callout {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -559,13 +554,6 @@ body,
   color: rgba(255, 255, 255, 0.82);
 }
 
-.google-card-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.1rem;
-  margin-top: 2rem;
-}
-
 .google-card {
   padding: 1.35rem;
   border: 1px solid var(--google-border);
@@ -585,35 +573,19 @@ body,
   line-height: 1.45;
 }
 
-.google-card-icon {
-  display: grid;
-  width: 2.2rem;
-  height: 2.2rem;
-  margin-bottom: 1rem;
-  place-items: center;
-  border-radius: 0.7rem;
-  color: white;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.google-card-icon.blue,
 .google-color-chips .blue {
   background: var(--google-blue);
 }
 
-.google-card-icon.red,
 .google-color-chips .red {
   background: var(--google-red);
 }
 
-.google-card-icon.yellow,
 .google-color-chips .yellow {
   background: var(--google-yellow);
   color: var(--google-ink);
 }
 
-.google-card-icon.green,
 .google-color-chips .green {
   background: var(--google-green);
 }
@@ -766,31 +738,6 @@ body,
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-}
-
-/* three-cards: let the cards fill the slide and centre their content */
-.slidev-layout.three-cards .google-card-grid {
-  flex: 1;
-  margin-top: 1.5rem;
-  padding-bottom: 1rem;
-  align-items: stretch;
-}
-
-.slidev-layout.three-cards .google-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 2rem 1.75rem;
-  border-radius: 1.25rem;
-}
-
-.slidev-layout.three-cards .google-card-icon {
-  width: 3.2rem;
-  height: 3.2rem;
-  margin-bottom: 1.75rem;
-  border-radius: 1rem;
-  font-size: 22px;
 }
 
 /* image-right with contain: show the whole picture on a soft backdrop */
